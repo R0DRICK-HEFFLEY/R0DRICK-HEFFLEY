@@ -53,11 +53,11 @@ tree: https://colormytree.me/2026/01KBH1WWMSW10KGC7Q1MHWJGQP
       <img src="https://github.com/R0DRICK-HEFFLEY/R0DRICK-HEFFLEY/blob/main/that%20is%20NOT%20rodrick%20but%20shh.png?raw=true" width="40%"> 
 
    
-Pt's Rodrick heffley , Oscar Piastri , Max Verstappen , Arctic wolf
+Pt's Rodrick heffley , Oscar Piastri , Max Verstappen , Arctic wolf , Rafael Camara
 
 Pt's Rodrick Heffley and Dean Taylor Yume
    
- [@pt-walk-of-fame](https://github.com/pt-walk-of-fame) [@Title-town](https://github.com/title-town) [@ponytownyumeshippers](https://github.com/ponytownyumeshippers) [@ponychievements](https://github.com/ponychievements) [@pt-loveforfictional](https://github.com/pt-loveforfictional) [@pt-heavyfictkin](https://github.com/pt-heavyfictkin) [@animal-town](https://github.com/animal-town) [@piddlesjet](https://github.com/piddlesjet) 
+ [@pt-walk-of-fame](https://github.com/pt-walk-of-fame) [@Title-town](https://github.com/title-town) [@ponytownyumeshippers](https://github.com/ponytownyumeshippers) [@ponychievements](https://github.com/ponychievements) [@pt-loveforfictional](https://github.com/pt-loveforfictional) [@pt-heavyfictkin](https://github.com/pt-heavyfictkin) [@animal-town](https://github.com/animal-town) [@piddlesjet](https://github.com/piddlesjet) [@pt-everypony](https://github.com/pt-everypony) 
 </details> <div align="center">
 
 
