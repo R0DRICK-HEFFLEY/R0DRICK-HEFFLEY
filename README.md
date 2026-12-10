@@ -17,7 +17,7 @@ tree: https://colormytree.me/2026/01KBH1WWMSW10KGC7Q1MHWJGQP
    Osdd-1b - autism  ୭⋆
     
     
-   Rodrick kssr since 03/11/2015 <3 
+   Rodrick kssr since 01/1/2015 <3 Js causally had the wrong date and was uninformed
 </div>
 <div align="center"> <details>
     <summary>F1 Kins + Byi</summary>
