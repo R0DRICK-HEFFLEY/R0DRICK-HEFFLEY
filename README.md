@@ -21,7 +21,7 @@ tree: https://colormytree.me/2026/01KBH1WWMSW10KGC7Q1MHWJGQP
 </div>
 <div align="center"> <details>
     <summary>F1 Kins + Byi</summary>
-    IRL- mv3 , op81 , rc50 , ka12 (do not speak to mi of kimi im mad as shit , i dont support that damn facist) , yt22 , ln4. 
+    IRL- mv3 , op81 , rc50 , ka12 , yt22 , ln4. 
   BOO I participate in rpf , but i believe it should be kept to the community and not the real ppl !
  <img src="https://github.com/user-attachments/assets/0687fac5-64a4-47a9-8c5c-0738b883298c"alt="Button Description" width="130%"> 
  yes I furgot yuki STOP STOP I'LL CRY DONT MENTION IT IK IK I LOVE HIM SM I WAS JS INA RUSH
