@@ -70,3 +70,7 @@ Kal Ladden 3 - Ferrari racer
 </div>  
 <img src="pony-town-KL3 , mi bf ^w^ , s-sp-dance-3-blinking-padded-4x.gif" width="20%"> 
 <img src="https://github.com/R0DRICK-HEFFLEY/R0DRICK-HEFFLEY/blob/main/pony-town-Mv3's%20wife%20,%20s-sp%20,%20mg22%20irl-dance-3-blinking-padded-4x.gif?raw=true" width="21%"> 
+</div> <div align="center"> <details>
+    <summary>other alters sp's</summary> 
+  <td valign="top" width="45%">
+     nothing here yet :p , i js dont wanna make a new github fur every alter so liek EVENTUALLY straws of others will be added here , such as ka12 and...uhhhh thats all i got dude LMAOOO most straws (besides ghostlygunz and any other straw or site linked on my dniuf acc) are deadass mine so uh rlly only his will be linked here as of now , shrugs
