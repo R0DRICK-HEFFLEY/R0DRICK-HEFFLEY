@@ -73,4 +73,4 @@ Kal Ladden 3 - Ferrari racer
 </div> <div align="center"> <details>
     <summary>other alters sp's</summary> 
   <td valign="top" width="45%">
-     nothing here yet :p , i js dont wanna make a new github fur every alter so liek EVENTUALLY straws of others will be added here , such as ka12 and...uhhhh thats all i got dude LMAOOO most straws (besides ghostlygunz and any other straw or site linked on my dniuf acc) are deadass mine so uh rlly only his will be linked here as of now , shrugs
+     nothing here yet :p , i js dont wanna make a new github fur every alter so liek EVENTUALLY straws of others will be added here , such as ka12 and...uhhhh thats all i got dude LMAOOO most straws (besides ghostlygunz and any other straw or site linked on my dniuf acc that isnt rodricksheart) are deadass mine so uh rlly only his will be linked here as of now when its made , shrugs
