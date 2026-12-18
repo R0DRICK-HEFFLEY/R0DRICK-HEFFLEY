@@ -57,7 +57,7 @@ Pt's Rodrick heffley , Oscar Piastri , Max Verstappen , Arctic wolf , Rafael Cam
 
 Pt's Rodrick Heffley and Dean Taylor Yume
    
- [@pt-walk-of-fame](https://github.com/pt-walk-of-fame) [@Title-town](https://github.com/title-town) [@ponytownyumeshippers](https://github.com/ponytownyumeshippers) [@ponychievements](https://github.com/ponychievements) [@pt-loveforfictional](https://github.com/pt-loveforfictional) [@pt-heavyfictkin](https://github.com/pt-heavyfictkin) [@animal-town](https://github.com/animal-town) [@piddlesjet](https://github.com/piddlesjet) [@pt-everypony](https://github.com/pt-everypony) 
+ [@pt-walk-of-fame](https://github.com/pt-walk-of-fame) [@Title-town](https://github.com/title-town) [@ponytownyumeshippers](https://github.com/ponytownyumeshippers) [@ponychievements](https://github.com/ponychievements) [@pt-loveforfictional](https://github.com/pt-loveforfictional) [@pt-heavyfictkin](https://github.com/pt-heavyfictkin) [@animal-town](https://github.com/animal-town) [@piddlesjet](https://github.com/piddlesjet) [@pt-everypony](https://github.com/pt-everypony) [@pt-fandoms](https://github.com/pt-fandom)
 </details> <div align="center">
 
 
