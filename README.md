@@ -53,7 +53,7 @@ tree: https://colormytree.me/2026/01KBH1WWMSW10KGC7Q1MHWJGQP
       <img src="https://github.com/R0DRICK-HEFFLEY/R0DRICK-HEFFLEY/blob/main/that%20is%20NOT%20rodrick%20but%20shh.png?raw=true" width="40%"> 
 
    
-Pt's Rodrick heffley , Oscar Piastri , Max Verstappen , Arctic wolf , Rafael Camara
+Pt's Rodrick heffley , Oscar Piastri , Max Verstappen , Arctic wolf , Rafael Camara , Yuki Tsunoda
 
 Pt's Rodrick Heffley and Dean Taylor Yume
    
