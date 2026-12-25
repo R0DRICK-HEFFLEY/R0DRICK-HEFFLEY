@@ -1,5 +1,4 @@
 ## The rodrick luvr :3 
-tree: https://colormytree.me/2026/01KBH1WWMSW10KGC7Q1MHWJGQP
 <img align="left" width="330" src="https://github.com/R0DRICK-HEFFLEY/R0DRICK-HEFFLEY/blob/main/da%20big%20rodrick.png?raw=true" alt="Image description"> 
 
 <img align="right" width="340" src="https://github.com/R0DRICK-HEFFLEY/R0DRICK-HEFFLEY/raw/main/yippie%20rodrick.png?raw=true" alt="Image description">
@@ -73,4 +72,9 @@ Kal Ladden 3 - Ferrari racer
 </div> <div align="center"> <details>
     <summary>other alters sp's</summary> 
   <td valign="top" width="45%">
-     nothing here yet :p , i js dont wanna make a new github fur every alter so liek EVENTUALLY straws of others will be added here (i ended STILL HAVING TO MAKE ONE FUR KIMI , FUCK MY CHUD ASS LIFE) , such as Casper and...uhhhh thats all i got dude LMAOOO most straws (besides ghostlygunz and any other straw or site linked on my dniuf acc that isnt rodricksheart) are deadass mine so uh idk they'll appear as ppl start to front more w mi
+    so i dont have to make a new github fur every alter , more will appear with time.
+   
+caspers
+   <a href="https://ghostlygunz.straw.page/">
+  <img src="https://github.com/user-attachments/assets/5efa27cc-91eb-4a81-bb69-62c046e7baba" width="200" alt="Description">
+</a>
